@@ -1,0 +1,27 @@
+QMainWindow {
+    background-color: #f5f6fa;
+    color: #2c3e50;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 11pt;
+}
+
+QTreeWidget {
+    background: #ffffff;
+    border: 1px solid #dcdde1;
+}
+
+QLabel#originalLabel, QLabel#processedLabel {
+    background: #ffffff;
+    border: 1px dashed #dcdde1;
+    min-height: 320px;
+}
+
+QTextBrowser#learnPanel {
+    background: #ffffff;
+    border: 1px solid #dcdde1;
+    padding: 10px;
+}
+
+QMenuBar, QMenu {
+    background: #ecf0f1;
+}
